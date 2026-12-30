@@ -1,0 +1,1 @@
+# yonaka-ryokan
